@@ -5,7 +5,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/system-scan?username=ankushujawane&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F149705693%3Fu%3D4dcee8571e541332bc21ae225d652f776557eeea%26v%3D4&style=terminal&v=oss-system-scan-1&mode=light" />
-  https://contribcard.cncf.io/AnkushUjawane
+  <img src="https://www.gitskins.com/api/section/system-scan?username=ankushujawane&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F149705693%3Fu%3D4dcee8571e541332bc21ae225d652f776557eeea%26v%3D4&style=terminal&v=oss-system-scan-1&mode=dark" width="860" alt="Ankush Ujawane animated maintainer system scan" />
 </picture>
 </p>
 </div>
